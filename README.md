@@ -114,13 +114,9 @@ Taken on Windows Server 2022. The user name is masked.
 
 ## Test status
 
-Tested on Windows Server 2022 and 2025.
+Tested on Windows Server 2022 and 2025 with Veeam Backup & Replication 13.2.0.193.
 
-Details for Windows Server 2022 & 2025 with Veeam Backup & Replication 13.2.0.193:
-
-- **Audit:** all 16 scripted recommendations
-
-The included baseline comes from Windows Server 2025 (build 26100). On Windows Server 2022 the script uses its built-in defaults.
+The included baseline comes from Windows Server 2025 (build 26100).
 
 Try it on a test server first and take a VM snapshot.
 
