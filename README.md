@@ -1,4 +1,6 @@
-# SCA-Undo
+# Veeam SCA Undo | Playing the UNO Reverse Card on KB4525
+
+*Because even hardening deserves an Undo button.*
 
 Undo, audit and reset for the **Veeam Security & Compliance Analyzer** hardening script from [KB4525](https://www.veeam.com/kb4525) (version 1.93, Veeam Backup & Replication 13).
 
