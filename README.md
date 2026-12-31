@@ -90,11 +90,23 @@ A file named `SCA-Baseline_<OS>_build<nnnnn>_*.json` next to the script is loade
 
 ## Screenshots
 
-Taken with an earlier version, before menu options 5 (audit) and 6 (reset) were added. Host name and IDs are masked.
+Taken on Windows Server 2022. The user name is masked.
 
-![Menu with undo option](docs/images/01-menu.png)
+**Menu** with undo, audit and reset:
 
-![Applying six recommendations with snapshots](docs/images/02-apply-with-snapshots.png)
+![Menu](docs/images/01-menu.png)
+
+**Hardening** a single recommendation, snapshot saved first:
+
+![Hardening with snapshot](docs/images/02-apply-with-snapshots.png)
+
+**Audit** on a server that is already hardened (excerpt):
+
+![Audit](docs/images/04-audit.png)
+
+**Reset** with preview, confirmation, snapshot and the command to undo it:
+
+![Reset to default](docs/images/05-reset.png)
 
 ## Limitations
 
