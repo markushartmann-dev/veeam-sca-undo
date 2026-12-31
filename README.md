@@ -33,7 +33,20 @@ This version saves the affected settings before each change and can restore them
 
 Undo, audit, reset and baseline export also run without the Veeam service. IDs 19 and 21 need the Veeam PowerShell module.
 
+## First run
+
+Windows blocks scripts downloaded from the internet, and the script does not run in Windows PowerShell 5.1. If you see `is not digitally signed. You cannot run this script on the current system`, open a console as administrator in the script folder, unblock the file and start it with PowerShell 7 (`pwsh`):
+
+```powershell
+Unblock-File .\SCA-Undo.ps1
+pwsh -File .\SCA-Undo.ps1
+```
+
+If your execution policy only allows signed scripts, use `pwsh -ExecutionPolicy Bypass -File .\SCA-Undo.ps1`. This applies to that single run only. A policy set by GPO still takes precedence.
+
 ## Usage
+
+Run these commands in a PowerShell 7 console started as administrator.
 
 ```powershell
 # Interactive menu
