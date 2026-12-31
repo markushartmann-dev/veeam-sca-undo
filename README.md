@@ -1,6 +1,6 @@
 ![You played KB4525. I play Reverse. Because even hardening deserves an Undo button.](docs/images/banner.jpg)
 
-# Veeam SCA Undo | Playing the UNO Reverse Card on KB4525
+# Playing the Reverse Card on KB4525
 
 *Because even hardening deserves an Undo button.*
 
