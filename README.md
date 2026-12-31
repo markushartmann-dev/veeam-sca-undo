@@ -112,6 +112,15 @@ Taken on Windows Server 2022. The user name is masked.
 
 ![Reset to default](docs/images/05-reset.png)
 
+## Test status
+
+Tested with Veeam Backup & Replication 13.2.0.193 on Windows Server 2022:
+
+- **Audit:** all 16 scripted recommendations
+- **Hardening, undo and reset:** ID 19 (Linux host trust policy) only
+
+Undo and reset of the other IDs have not been tested on this setup yet. Try them on a test server first and take a VM snapshot.
+
 ## Limitations
 
 - **ID 34 (LSASS):** if `RunAsPPL=1` was active on a UEFI system and the server has been rebooted since, removing the registry value is not enough. Microsoft's opt-out tool is required.
