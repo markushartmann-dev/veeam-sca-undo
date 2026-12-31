@@ -1,0 +1,305 @@
+{
+  "Created": "2026-10-07T22:04:43",
+  "Computer": "TEST",
+  "Os": {
+    "Build": 26100,
+    "IsServer": true,
+    "IsDC": false,
+    "Label": "Windows Server 2025"
+  },
+  "Items": {
+    "1": [
+      {
+        "Kind": "Service",
+        "Name": "TermService",
+        "Exists": true,
+        "StartType": "Manual",
+        "Status": "Running"
+      }
+    ],
+    "2": [
+      {
+        "Kind": "Service",
+        "Name": "RemoteRegistry",
+        "Exists": true,
+        "StartType": "Automatic",
+        "Status": "Running"
+      }
+    ],
+    "3": [
+      {
+        "Kind": "Service",
+        "Name": "WinRM",
+        "Exists": true,
+        "StartType": "Automatic",
+        "Status": "Running"
+      }
+    ],
+    "4": [
+      {
+        "Kind": "FirewallProfile",
+        "Name": "Domain",
+        "Enabled": "True"
+      },
+      {
+        "Kind": "FirewallProfile",
+        "Name": "Private",
+        "Enabled": "True"
+      },
+      {
+        "Kind": "FirewallProfile",
+        "Name": "Public",
+        "Enabled": "True"
+      }
+    ],
+    "5": [
+      {
+        "Kind": "RegValue",
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\WDigest",
+        "Name": "UseLogonCredential",
+        "KeyExists": true,
+        "Exists": false,
+        "Type": null,
+        "Data": null
+      }
+    ],
+    "6": [
+      {
+        "Kind": "RegValue",
+        "Path": "SYSTEM\\CurrentControlSet\\Services\\WinHttpAutoProxySvc",
+        "Name": "Start",
+        "KeyExists": true,
+        "Exists": true,
+        "Type": "DWord",
+        "Data": 3
+      },
+      {
+        "Kind": "RegValue",
+        "Path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\WinHttp",
+        "Name": "DisableWpad",
+        "KeyExists": true,
+        "Exists": false,
+        "Type": null,
+        "Data": null
+      }
+    ],
+    "7": [
+      {
+        "Kind": "RegValue",
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\SSL 2.0\\Server",
+        "Name": "Enabled",
+        "KeyExists": false,
+        "Exists": false,
+        "Type": null,
+        "Data": null
+      },
+      {
+        "Kind": "RegValue",
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\SSL 2.0\\Server",
+        "Name": "DisabledByDefault",
+        "KeyExists": false,
+        "Exists": false,
+        "Type": null,
+        "Data": null
+      },
+      {
+        "Kind": "RegValue",
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\SSL 2.0\\Client",
+        "Name": "Enabled",
+        "KeyExists": false,
+        "Exists": false,
+        "Type": null,
+        "Data": null
+      },
+      {
+        "Kind": "RegValue",
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\SSL 2.0\\Client",
+        "Name": "DisabledByDefault",
+        "KeyExists": false,
+        "Exists": false,
+        "Type": null,
+        "Data": null
+      },
+      {
+        "Kind": "RegKeyRemoveIfEmpty",
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\SSL 2.0"
+      },
+      {
+        "Kind": "RegValue",
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\SSL 3.0\\Server",
+        "Name": "Enabled",
+        "KeyExists": false,
+        "Exists": false,
+        "Type": null,
+        "Data": null
+      },
+      {
+        "Kind": "RegValue",
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\SSL 3.0\\Server",
+        "Name": "DisabledByDefault",
+        "KeyExists": false,
+        "Exists": false,
+        "Type": null,
+        "Data": null
+      },
+      {
+        "Kind": "RegValue",
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\SSL 3.0\\Client",
+        "Name": "Enabled",
+        "KeyExists": false,
+        "Exists": false,
+        "Type": null,
+        "Data": null
+      },
+      {
+        "Kind": "RegValue",
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\SSL 3.0\\Client",
+        "Name": "DisabledByDefault",
+        "KeyExists": false,
+        "Exists": false,
+        "Type": null,
+        "Data": null
+      },
+      {
+        "Kind": "RegKeyRemoveIfEmpty",
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\SSL 3.0"
+      },
+      {
+        "Kind": "RegValue",
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\TLS 1.0\\Server",
+        "Name": "Enabled",
+        "KeyExists": false,
+        "Exists": false,
+        "Type": null,
+        "Data": null
+      },
+      {
+        "Kind": "RegValue",
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\TLS 1.0\\Server",
+        "Name": "DisabledByDefault",
+        "KeyExists": false,
+        "Exists": false,
+        "Type": null,
+        "Data": null
+      },
+      {
+        "Kind": "RegValue",
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\TLS 1.0\\Client",
+        "Name": "Enabled",
+        "KeyExists": false,
+        "Exists": false,
+        "Type": null,
+        "Data": null
+      },
+      {
+        "Kind": "RegValue",
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\TLS 1.0\\Client",
+        "Name": "DisabledByDefault",
+        "KeyExists": false,
+        "Exists": false,
+        "Type": null,
+        "Data": null
+      },
+      {
+        "Kind": "RegKeyRemoveIfEmpty",
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\TLS 1.0"
+      },
+      {
+        "Kind": "RegValue",
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\TLS 1.1\\Server",
+        "Name": "Enabled",
+        "KeyExists": false,
+        "Exists": false,
+        "Type": null,
+        "Data": null
+      },
+      {
+        "Kind": "RegValue",
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\TLS 1.1\\Server",
+        "Name": "DisabledByDefault",
+        "KeyExists": false,
+        "Exists": false,
+        "Type": null,
+        "Data": null
+      },
+      {
+        "Kind": "RegValue",
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\TLS 1.1\\Client",
+        "Name": "Enabled",
+        "KeyExists": false,
+        "Exists": false,
+        "Type": null,
+        "Data": null
+      },
+      {
+        "Kind": "RegValue",
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\TLS 1.1\\Client",
+        "Name": "DisabledByDefault",
+        "KeyExists": false,
+        "Exists": false,
+        "Type": null,
+        "Data": null
+      },
+      {
+        "Kind": "RegKeyRemoveIfEmpty",
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\SCHANNEL\\Protocols\\TLS 1.1"
+      }
+    ],
+    "8": [
+      {
+        "Kind": "RegValue",
+        "Path": "SOFTWARE\\Microsoft\\Windows Script Host\\Settings",
+        "Name": "Enabled",
+        "KeyExists": true,
+        "Exists": false,
+        "Type": null,
+        "Data": null
+      }
+    ],
+    "9": [
+      {
+        "Kind": "WindowsFeature",
+        "Name": "SMB1Protocol",
+        "State": "Disabled"
+      },
+      {
+        "Kind": "SmbServer",
+        "Settings": {
+          "EnableSMB1Protocol": false
+        }
+      }
+    ],
+    "10": [
+      {
+        "Kind": "RegValue",
+        "Path": "SOFTWARE\\Policies\\Microsoft\\Windows NT\\DNSClient",
+        "Name": "EnableMultiCast",
+        "KeyExists": false,
+        "Exists": false,
+        "Type": null,
+        "Data": null
+      }
+    ],
+    "11": [
+      {
+        "Kind": "SmbServer",
+        "Settings": {
+          "EncryptData": false,
+          "EnableSecuritySignature": false,
+          "RequireSecuritySignature": false
+        }
+      }
+    ],
+    "34": [
+      {
+        "Kind": "RegValue",
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\Lsa",
+        "Name": "RunAsPPL",
+        "KeyExists": true,
+        "Exists": true,
+        "Type": "DWord",
+        "Data": 0
+      }
+    ]
+  }
+}
