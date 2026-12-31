@@ -42,6 +42,10 @@ Unblock-File .\SCA-Undo.ps1
 pwsh -File .\SCA-Undo.ps1
 ```
 
+Instead of `Unblock-File`, you can also right-click the file, open **Properties**, tick **Unblock** and confirm with **OK**:
+
+![Unblock checkbox in the file properties](docs/images/03-unblock.png)
+
 If your execution policy only allows signed scripts, use `pwsh -ExecutionPolicy Bypass -File .\SCA-Undo.ps1`. This applies to that single run only. A policy set by GPO still takes precedence.
 
 ## Usage
