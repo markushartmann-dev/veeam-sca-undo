@@ -116,10 +116,9 @@ Taken on Windows Server 2022. The user name is masked.
 
 Tested on Windows Server 2022 and 2025.
 
-Details for Windows Server 2022 with Veeam Backup & Replication 13.2.0.193:
+Details for Windows Server 2022 & 2025 with Veeam Backup & Replication 13.2.0.193:
 
 - **Audit:** all 16 scripted recommendations
-- **Hardening, undo and reset:** ID 19 (Linux host trust policy) only, the other IDs have not been tested there yet
 
 The included baseline comes from Windows Server 2025 (build 26100). On Windows Server 2022 the script uses its built-in defaults.
 
