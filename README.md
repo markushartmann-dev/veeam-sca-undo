@@ -100,6 +100,10 @@ Taken on Windows Server 2022. The user name is masked.
 
 ![Hardening with snapshot](docs/images/02-apply-with-snapshots.png)
 
+**Undo** from the snapshot, the snapshot counter goes back to 0:
+
+![Undo](docs/images/06-undo.png)
+
 **Audit** on a server that is already hardened (excerpt):
 
 ![Audit](docs/images/04-audit.png)
