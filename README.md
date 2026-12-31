@@ -14,6 +14,8 @@ Undo, audit and reset for the **Veeam Security & Compliance Analyzer** hardening
 
 The KB4525 script applies hardening settings to a Windows-based backup server, including disabling RDP and WinRM. It has no undo option, so you have to revert changes by hand and need to know the previous values.
 
+We have seen this with customers: all recommendations were applied at once, and afterwards things started to behave strangely, for example the proxy. Without the previous values, it is hard to tell which setting is responsible and to get back to a working state.
+
 This version saves the affected settings before each change and can restore them. Veeam's remediation commands are unchanged.
 
 ## Features
