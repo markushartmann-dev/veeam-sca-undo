@@ -12,9 +12,9 @@ Undo, audit and reset for the **Veeam Security & Compliance Analyzer** hardening
 
 ## Why
 
-The KB4525 script applies hardening settings to a Windows-based backup server, including disabling RDP and WinRM. It has no undo option, so you have to revert changes by hand and need to know the previous values.
+The KB4525 script applies hardening settings to a Windows-based backup server and changes services, protocols and registry values. It has no undo option, so you have to revert changes by hand and need to know the previous values.
 
-We have seen this with customers: all recommendations were applied at once, and afterwards things started to behave strangely, for example the WinHTTP proxy (ID 6 disables the `WinHttpAutoProxySvc` service). Without the previous values, it is hard to tell which setting is responsible and to get back to a working state.
+We have seen this with customers: all recommendations were applied at once, and afterwards things started to behave strangely, for example the WinHTTP proxy (ID 6 disables the `WinHttpAutoProxySvc` service). Without the previous values, it is hard to tell which setting is responsible and to get back to a working state. A service provider describes a similar case in the [Veeam R&D Forums](https://forums.veeam.com/veeam-backup-replication-f2/security-and-compliance-analyser-breaks-networking-t102309.html): after running the script, a server lost its network connection, and ID 6 was the cause.
 
 This version saves the affected settings before each change and can restore them. Veeam's remediation commands are unchanged.
 
@@ -62,20 +62,20 @@ Run these commands in a PowerShell 7 console started as administrator.
 
 # Undo: list snapshots, restore selected IDs, restore everything
 .\SCA-Undo.ps1 -Undo list
-.\SCA-Undo.ps1 -Undo 1,3
+.\SCA-Undo.ps1 -Undo 6,8
 .\SCA-Undo.ps1 -Undo all
 
 # Audit against defaults (read-only)
 .\SCA-Undo.ps1 -Audit
 
 # Reset selected IDs to default (preview + confirmation)
-.\SCA-Undo.ps1 -ResetToDefault 1,3,10
+.\SCA-Undo.ps1 -ResetToDefault 6,8,10
 
 # Export a baseline on a clean Windows system
 .\SCA-Undo.ps1 -ExportBaseline
 ```
 
-If RDP is already disabled, run the undo from the local or VM console.
+If you can no longer reach the server remotely, run the undo from the local or VM console.
 
 ### Parameters
 
